@@ -85,6 +85,11 @@ harness; this file is product additions only.
   (a new slice genuinely needing live verification, a suspected bug, a substantial design batch, or
   the owner asks); targeted checks only — full 9-check/suite runs only at milestones or on request.
 - Docs is dispatched only when docs, contracts or status need writing.
+- Git: after each meaningful completed + verified slice, commit on `main` with a
+  clear concise message (one commit per slice, not per micro-edit) and push to
+  `origin main`; check `git status`/`git diff --stat` first; never commit
+  `.env`, `data/`, `.venv/`, `node_modules/`, `.opencode/artifacts/` or caches;
+  never force-push; safely pull/rebase if the remote moved.
 - Backend/Frontend coding workers keep the implementation pipeline moving and get independent work
   when waiting on each other; idle workers are handled by the harness keepalive timer.
 - Backend/Frontend coding workers do not run the full `make test` suite (or full 9 screenshot checks) as
