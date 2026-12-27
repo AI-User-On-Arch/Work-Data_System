@@ -1,0 +1,47 @@
+{
+  "now": {
+    "cmd": ".opencode/checks/shot.sh '#/' .opencode/artifacts/now.png 'Open work'",
+    "show": ".opencode/artifacts/now.png",
+    "timeout": 40
+  },
+  "all-work": {
+    "cmd": ".opencode/checks/shot.sh '#/work' .opencode/artifacts/all-work.png 'All work'",
+    "show": ".opencode/artifacts/all-work.png",
+    "timeout": 40
+  },
+  "new-work": {
+    "cmd": ".opencode/checks/shot.sh '#/work/new' .opencode/artifacts/new-work.png 'Checklist preview'",
+    "show": ".opencode/artifacts/new-work.png",
+    "timeout": 40
+  },
+  "item-detail": {
+    "cmd": ".opencode/checks/shot.sh '#/work/wrk_b8ac5d754078' .opencode/artifacts/item-detail.png 'State actions'",
+    "show": ".opencode/artifacts/item-detail.png",
+    "timeout": 40
+  },
+  "schedule": {
+    "cmd": ".opencode/checks/shot.sh '#/schedule' .opencode/artifacts/schedule.png 'Run schedule'",
+    "show": ".opencode/artifacts/schedule.png",
+    "timeout": 40
+  },
+  "types": {
+    "cmd": ".opencode/checks/shot.sh '#/types' .opencode/artifacts/types.png 'Work types define checklists' --absent 'Create type'",
+    "show": ".opencode/artifacts/types.png",
+    "timeout": 40
+  },
+  "login": {
+    "cmd": ".opencode/checks/shot.sh '#/' .opencode/artifacts/login.png 'Sign in' --no-login --absent-selector '.app-shell' --absent 'Open work'",
+    "show": ".opencode/artifacts/login.png",
+    "timeout": 40
+  },
+  "dark": {
+    "cmd": ".opencode/checks/shot.sh '#/' .opencode/artifacts/dark.png 'Open work' --dark",
+    "show": ".opencode/artifacts/dark.png",
+    "timeout": 40
+  },
+  "phone": {
+    "cmd": ".opencode/checks/shot.sh '#/' .opencode/artifacts/phone.png 'Open work' --phone",
+    "show": ".opencode/artifacts/phone.png",
+    "timeout": 40
+  }
+}

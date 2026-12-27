@@ -1,0 +1,22 @@
+{
+  "config_version": 1,
+  "company": {
+    "name": "Company",
+    "slug": "company"
+  },
+  "ai": {
+    "provider": "none",
+    "model": "",
+    "base_url": "",
+    "timeout_s": 30
+  },
+  "stt": {
+    "provider": "none",
+    "model": "",
+    "base_url": "",
+    "timeout_s": 30
+  },
+  "visibility": {
+    "workers_see_all": false
+  }
+}

@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Runtime data
+data/
+config/company.json
+.env
+.env.*
+!.env.example
+
+# Frontend
+frontend/dist/
+node_modules/
+frontend/node_modules/
+
+# Logs, local scratch, harness screenshots
+*.log
+logs/
+tmp/
+.opencode/artifacts/
+
+# Keys / coverage
+*.pem
+*.key
+.coverage
+htmlcov/
+
+# OS / editors
+.DS_Store
+*.swp

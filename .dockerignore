@@ -1,0 +1,11 @@
+.venv
+__pycache__
+*.pyc
+data
+frontend/dist
+frontend/node_modules
+.git
+docs
+tests
+project_eval.md
+project_eval.pdf
