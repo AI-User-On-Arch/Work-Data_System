@@ -3,7 +3,7 @@
 Single home for Work Data's **queued or unbuilt** work: remaining gaps on
 partial slices, not-built features and open decisions. Built contracts live in
 `docs/Information.md`, `docs/UI.md`, `docs/CONCEPT.md`, `docs/INSTALL.md`,
-`docs/AGENT.md` and `README.md`; fully built slices are listed once under
+`docs/AGENT.md`, `docs/OVERVIEW.md` and `README.md`; fully built slices are listed once under
 Built (reference) at the end.
 
 Status: **NOT BUILT** = contract accepted, no verified code; **PARTIAL** = core

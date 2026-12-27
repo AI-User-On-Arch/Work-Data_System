@@ -77,7 +77,9 @@ harness; this file is product additions only.
 - Contract before code: intended behavior in the relevant doc section first; docs/code disagree → fix docs
   first. Built docs concise (what exists); unbuilt/partial specs only in `docs/PLANNED.md`; same change
   updates topic doc + status; a cold reader understands behavior from docs alone.
-- Docs: `CONCEPT` (what/why), `Information` (architecture, model, API, status, roles), `UI` (surfaces/visual rules), `PLANNED` (unbuilt), `INSTALL` (run/dev/test); read relevant section; edit in place.
+- Docs: `CONCEPT` (what/why), `OVERVIEW` (suite, status snapshot, docs table, quick start),
+  `Information` (architecture, model, API, status, roles), `UI` (surfaces/visual rules), `PLANNED`
+  (unbuilt); read the relevant section; edit in place.
 
 ## Worker workflow (project additions)
 
